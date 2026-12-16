@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use the EmbodiedSplit materials, please cite the accompanying paper."
+title: "EmbodiedSplit · Collaborative inference for embodied intelligence in 6G"
+url: "https://github.com/WanluSun/EmbodiedSplit"
+authors:
+  - family-names: Sun
+    given-names: Wanlu
+  - family-names: Yuan
+    given-names: Zhenhui
+  - family-names: Ji
+    given-names: Xiang
+  - family-names: Han
+    given-names: Yi
+  - family-names: Li
+    given-names: Qing
+  - family-names: Zheng
+    given-names: Gan
+preferred-citation:
+  type: article
+  title: "Where Should Models Run? A Collaborative Inference Framework for Embodied Intelligence in 6G"
+  authors:
+    - family-names: Sun
+      given-names: Wanlu
+    - family-names: Yuan
+      given-names: Zhenhui
+    - family-names: Ji
+      given-names: Xiang
+    - family-names: Han
+      given-names: Yi
+    - family-names: Li
+      given-names: Qing
+    - family-names: Zheng
+      given-names: Gan
+  journal: "arXiv preprint arXiv:2611.11023"
+  year: 2026
